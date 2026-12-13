@@ -1,13 +1,13 @@
 {
-    "versionCode":  3,
+    "versionCode":  2003,
     "versionName":  "1.0.2",
     "minSupportedCode":  1,
     "forceUpdate":  false,
     "apkUrl":  "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.0.2/SpellSpeak-v1.0.2-arm64.apk",
     "apkSize":  47278743,
-    "sha256":  "de888e23aff8b667232c4080d6fff545d4e6691ccf9bbfab349ef2fc9a296d09",
-    "publishedAt":  "2026-12-13T12:13:16Z",
+    "sha256":  "4e18c7263a652849f0a670d0a5a9e31971229cd23bc645dcacd760fa9fc3cd30",
+    "publishedAt":  "2026-12-13T12:17:16Z",
     "changelog":  [
-                      "验证应用内在线检测与一键覆盖升级流程,支持多线路断点续传与 SHA-256 完整性校验,升级后自动保留本地金币、角色属性与离线语音模型"
+                      "修复 split-per-abi 架构偏移导致的版本号对齐问题,支持多线路断点续传与 SHA-256 完整性校验,升级后自动保留本地金币、角色属性与离线语音模型"
                   ]
 }
