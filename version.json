@@ -1,0 +1,13 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "minSupportedCode":  1,
+    "forceUpdate":  false,
+    "apkUrl":  "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.0.1/SpellSpeak-v1.0.1-arm64.apk",
+    "apkSize":  47278743,
+    "sha256":  "3b7755bf87973077fa336e3951268df688aed5ae04b4cc953b9ea1b250410f24",
+    "publishedAt":  "2026-12-13T12:09:17Z",
+    "changelog":  [
+                      "新增应用内自动检测新版本与一键覆盖更新功能,支持多线路断点续传下载与 SHA-256 防篡改校验,设置页新增「应用版本与更新」管理卡片"
+                  ]
+}
