@@ -1,16 +1,16 @@
 {
-  "versionCode": 2015,
-  "versionName": "1.1.4",
+  "versionCode": 2016,
+  "versionName": "1.1.5",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.1.4/SpellSpeak-v1.1.4-arm64.apk",
-  "apkSize": 48019143,
-  "sha256": "92b135562c75c7af61de28c34e2e7ba0ec95ccda7313603c911977b80f760c6d",
-  "publishedAt": "2026-12-13T15:15:00Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.1.5/SpellSpeak-v1.1.5-arm64.apk",
+  "apkSize": 48469950,
+  "sha256": "da51319767d7e92b581a0a90fd895971ed77dae9b98049d30e6bc62c18e11c20",
+  "publishedAt": "2026-12-13T17:16:30Z",
   "changelog": [
-    "《山海经》青绿山水全站国风 UI 焕新，8 关异兽灵植与言灵剑仙立绘上线",
-    "接入 5 本英语分级词汇书（小学/初中/高中/四级/六级），按需实时拉取不占手机存储",
-    "重构标准修行战斗与黄金经济平衡（普通 5 词/暴击 4 词放奥义、首领与暴击金币赏金、商店道具重定价与双回合暴击药水）",
-    "默认发音切换为标准美音并调优示范音清晰教学语速，读错自动示范且奥义首次免扣蓝容错"
+    "新增 14 款《山海经》国风战斗与交互音效套装，设置页支持随时开关",
+    "离线语音评测升级 Moonshine v2 Base，支持启动自动锁定耳机/蓝牙/主麦与双路兜底解码，收音更稳更快",
+    "词库接口升级为单词自带精选双语例句，三阶奥义优先联动刚练过单词的例句并常驻「听示范」按钮",
+    "扩充 110+ 组同音词与英语读音骨架评分，纠音条直接显示引擎听到的识别词"
   ]
 }
