@@ -1,13 +1,16 @@
 {
-    "versionCode":  2003,
-    "versionName":  "1.0.2",
-    "minSupportedCode":  1,
-    "forceUpdate":  false,
-    "apkUrl":  "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.0.2/SpellSpeak-v1.0.2-arm64.apk",
-    "apkSize":  47278743,
-    "sha256":  "4e18c7263a652849f0a670d0a5a9e31971229cd23bc645dcacd760fa9fc3cd30",
-    "publishedAt":  "2026-12-13T12:17:16Z",
-    "changelog":  [
-                      "修复 split-per-abi 架构偏移导致的版本号对齐问题,支持多线路断点续传与 SHA-256 完整性校验,升级后自动保留本地金币、角色属性与离线语音模型"
-                  ]
+  "versionCode": 2015,
+  "versionName": "1.1.4",
+  "minSupportedCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.1.4/SpellSpeak-v1.1.4-arm64.apk",
+  "apkSize": 48019143,
+  "sha256": "92b135562c75c7af61de28c34e2e7ba0ec95ccda7313603c911977b80f760c6d",
+  "publishedAt": "2026-12-13T15:15:00Z",
+  "changelog": [
+    "《山海经》青绿山水全站国风 UI 焕新，8 关异兽灵植与言灵剑仙立绘上线",
+    "接入 5 本英语分级词汇书（小学/初中/高中/四级/六级），按需实时拉取不占手机存储",
+    "重构标准修行战斗与黄金经济平衡（普通 5 词/暴击 4 词放奥义、首领与暴击金币赏金、商店道具重定价与双回合暴击药水）",
+    "默认发音切换为标准美音并调优示范音清晰教学语速，读错自动示范且奥义首次免扣蓝容错"
+  ]
 }
