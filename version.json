@@ -1,16 +1,16 @@
 {
-  "versionCode": 2017,
-  "versionName": "1.2.0",
+  "versionCode": 2018,
+  "versionName": "1.2.1",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.0/SpellSpeak-v1.2.0-arm64.apk",
-  "apkSize": 48695321,
-  "sha256": "eabac043f75abfa4da0faf171fff5c990bc7a856895ff02010dba82aaa91ca2c",
-  "publishedAt": "2026-12-14T11:15:00Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.1/SpellSpeak-v1.2.1-arm64.apk",
+  "apkSize": 48761013,
+  "sha256": "0fea46eaf6e36e5f62ee33e4d772dd307cf31b46791111c3ff18faa9c98ddf33",
+  "publishedAt": "2026-12-14T12:45:00Z",
   "changelog": [
-    "正式接入 QQ 互联登录，加载页结束后原地呈现「QQ 登录 / 游客模式」极简双入口",
-    "上线全量山海云存档自动同步：金币、属性、背包、战绩、48 音标掌握度与词汇书偏好换机一键恢复",
-    "游客本机存档与 QQ 云存档完全物理隔离，互不串联且支持断网/强杀后自动补传",
-    "正式启用规范包名 com.dizzyelk.spellspeak 与正式发布签名（首次从旧测试版升级请先卸载旧包）"
+    "离线语音评测引擎升级为纯英文旗舰 NVIDIA Parakeet TDT 0.6B v2 (int8)，彻底解决短词吞词与误吐中文问题，并自动清理旧模型",
+    "设置页新增「音频播放语速」卡片，支持单词语速与句子语速 5 档独立调节、即时试听及 QQ 云存档同步",
+    "多词例句与三阶奥义默认播放语速优化放慢至更清晰的跟读节奏",
+    "三阶奥义朗读未达标时，纠音条直接显示引擎实际听到的英文原文"
   ]
 }
