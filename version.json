@@ -1,15 +1,14 @@
 {
-  "versionCode": 2019,
-  "versionName": "1.2.2",
+  "versionCode": 2020,
+  "versionName": "1.2.3",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.2/SpellSpeak-v1.2.2-arm64.apk",
-  "apkSize": 48761009,
-  "sha256": "c9216ada185bd3ec8fbfa278df6f2a54c23cbe3230c6e8f68a16bfa95fd577fe",
-  "publishedAt": "2026-12-14T13:01:00Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.3/SpellSpeak-v1.2.3-arm64.apk",
+  "apkSize": 48761013,
+  "sha256": "18cb4bb03b74291bff45e8f7e3304bab94b3c5d8f82d1b4728d33468dbaa954d",
+  "publishedAt": "2026-12-14T13:16:00Z",
   "changelog": [
-    "对战页面单词新增听示范按钮",
-    "优化音频播放语速调节（默认原始正常语速，单词与句子独立设置）",
-    "日常体验优化"
+    "修复部分极短英文单词示范发音开头缺失或模糊的问题",
+    "优化离线语音播放清晰度与稳定性"
   ]
 }
