@@ -1,16 +1,16 @@
 {
-  "versionCode": 2016,
-  "versionName": "1.1.5",
+  "versionCode": 2017,
+  "versionName": "1.2.0",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.1.5/SpellSpeak-v1.1.5-arm64.apk",
-  "apkSize": 48469950,
-  "sha256": "da51319767d7e92b581a0a90fd895971ed77dae9b98049d30e6bc62c18e11c20",
-  "publishedAt": "2026-12-13T17:16:30Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.0/SpellSpeak-v1.2.0-arm64.apk",
+  "apkSize": 48695321,
+  "sha256": "eabac043f75abfa4da0faf171fff5c990bc7a856895ff02010dba82aaa91ca2c",
+  "publishedAt": "2026-12-14T11:15:00Z",
   "changelog": [
-    "新增 14 款《山海经》国风战斗与交互音效套装，设置页支持随时开关",
-    "离线语音评测升级 Moonshine v2 Base，支持启动自动锁定耳机/蓝牙/主麦与双路兜底解码，收音更稳更快",
-    "词库接口升级为单词自带精选双语例句，三阶奥义优先联动刚练过单词的例句并常驻「听示范」按钮",
-    "扩充 110+ 组同音词与英语读音骨架评分，纠音条直接显示引擎听到的识别词"
+    "正式接入 QQ 互联登录，加载页结束后原地呈现「QQ 登录 / 游客模式」极简双入口",
+    "上线全量山海云存档自动同步：金币、属性、背包、战绩、48 音标掌握度与词汇书偏好换机一键恢复",
+    "游客本机存档与 QQ 云存档完全物理隔离，互不串联且支持断网/强杀后自动补传",
+    "正式启用规范包名 com.dizzyelk.spellspeak 与正式发布签名（首次从旧测试版升级请先卸载旧包）"
   ]
 }
