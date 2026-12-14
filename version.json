@@ -1,16 +1,15 @@
 {
-  "versionCode": 2018,
-  "versionName": "1.2.1",
+  "versionCode": 2019,
+  "versionName": "1.2.2",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.1/SpellSpeak-v1.2.1-arm64.apk",
-  "apkSize": 48761013,
-  "sha256": "0fea46eaf6e36e5f62ee33e4d772dd307cf31b46791111c3ff18faa9c98ddf33",
-  "publishedAt": "2026-12-14T12:45:00Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.2/SpellSpeak-v1.2.2-arm64.apk",
+  "apkSize": 48761009,
+  "sha256": "c9216ada185bd3ec8fbfa278df6f2a54c23cbe3230c6e8f68a16bfa95fd577fe",
+  "publishedAt": "2026-12-14T13:01:00Z",
   "changelog": [
-    "离线语音评测引擎升级为纯英文旗舰 NVIDIA Parakeet TDT 0.6B v2 (int8)，彻底解决短词吞词与误吐中文问题，并自动清理旧模型",
-    "设置页新增「音频播放语速」卡片，支持单词语速与句子语速 5 档独立调节、即时试听及 QQ 云存档同步",
-    "多词例句与三阶奥义默认播放语速优化放慢至更清晰的跟读节奏",
-    "三阶奥义朗读未达标时，纠音条直接显示引擎实际听到的英文原文"
+    "对战页面单词新增听示范按钮",
+    "优化音频播放语速调节（默认原始正常语速，单词与句子独立设置）",
+    "日常体验优化"
   ]
 }
