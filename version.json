@@ -5,9 +5,10 @@
   "forceUpdate": false,
   "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.3/SpellSpeak-v1.2.3-arm64.apk",
   "apkSize": 48761013,
-  "sha256": "d03b940bd94c93cf769daceeb86253bfdbf82bc4b71873fa861d9a066d8f174d",
-  "publishedAt": "2026-12-14T13:27:00Z",
+  "sha256": "ceb0f9ace6a10c43f7b1251b7c3891fc054bfd73b06bf16b5c6cbc19f24eb757",
+  "publishedAt": "2026-12-14T13:36:00Z",
   "changelog": [
+    "修复重新打开应用后未自动加载所选词汇书的问题",
     "修复部分极短单词及复数变形词的发音异常问题",
     "优化离线语音播放清晰度与稳定性"
   ]
