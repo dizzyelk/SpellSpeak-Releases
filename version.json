@@ -1,15 +1,15 @@
 {
-  "versionCode": 2020,
-  "versionName": "1.2.3",
+  "versionCode": 2021,
+  "versionName": "1.2.4",
   "minSupportedCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.3/SpellSpeak-v1.2.3-arm64.apk",
-  "apkSize": 48761013,
-  "sha256": "ceb0f9ace6a10c43f7b1251b7c3891fc054bfd73b06bf16b5c6cbc19f24eb757",
-  "publishedAt": "2026-12-14T13:36:00Z",
+  "apkUrl": "https://github.com/dizzyelk/SpellSpeak-Releases/releases/download/v1.2.4/SpellSpeak-v1.2.4-arm64.apk",
+  "apkSize": 48761009,
+  "sha256": "1e14dda36753ff5924bdd9d486877f144804db08f1acb09e70d0bea382f96a55",
+  "publishedAt": "2026-12-15T10:51:00Z",
   "changelog": [
-    "修复重新打开应用后未自动加载所选词汇书的问题",
-    "修复部分极短单词及复数变形词的发音异常问题",
-    "优化离线语音播放清晰度与稳定性"
+    "新增对战断点续闯，中途退出或重启应用可自动从上次关卡继续挑战",
+    "优化过关奖励结算，击败每一关立即发放金币并实时记录最高关卡",
+    "同步更新过关与战败结算展示，支持随 QQ 云存档自动保存当前进度"
   ]
 }
